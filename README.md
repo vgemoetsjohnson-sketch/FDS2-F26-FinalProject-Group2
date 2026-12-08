@@ -1,23 +1,51 @@
 # fds2-F26-finalproject-group2
+# Pregnancy Burdens, Stressors and Impacts
 # Names: Victoria Gemoets-Johnson, Elijah Gilbert, Anna Havner
 
-
-Team 2
+*Note*: Team 2
 - Anna (GitHub: @annahavner-byte) owns proposal.ipynb
 
 - Victoria (GitHub: @vgemoetsjohnson-sketch) . owns 00_load_data.ipynb
 
 - Elijah (GitHub: @elgilbert-star)
 
+# Summary
+
+This project investigates how socioeconomic circumstances, pregnancy-related health burdens, and postpartum health outcomes relate to maternal health. We use two publicly available datasets: the Perceived Vulnerability to Disease (PVD) pregnancy dataset and the Hypertension and Postpartum (HRSN) dataset. Our group explores three related research questions involving pregnancy-related physiological and psychological burdens, life circumstances associated with maternal stress, and the relationship between age, socioeconomic status (SES), and health. We use data cleaning, composite variable construction, exploratory visualizations, regression analysis, and predictive modeling to investigate these relationships. In particular, we examine whether age changes the relationship between SES and health and whether maternal health patterns differ across the two datasets.
+
+# Research Questions
+
+Anna: Does a mother's pre-existing physiological or psychological burden compound the negative impacts of pregnancy-related complications on newborn health?
+
+Elijah: Which life circumstances best predict pregnant women's stress: economic status, relationship stability, or whether the pregnancy was planned?
+
+Victoria: How does age impact the relationship between socioeconomic status and the health of an individual across both datasets?
+
+# Data Sources
+We use two publicly available datasets obtained through the Open Science Framework (OSF).
+
+*Perceived Vulnerability to Disease: https://osf.io/7fjd6/files/5c84q*
+
+Used for examining pregnancy-related health conditions, socioeconomic indicators, stress, and disease-related measures. You can download the dataset from the OSF link, click on the download button at the very top right corner of the page. From there click the upload button in jupyter lab and add it to the data folder (all data sets have been uploaded by us to the folder)
+
+*Hypertension and Postpartum: https://osf.io/hq7vg/files/bcgwt*
 
 
-# Project Proposal
 
-by: Victoria Gemoets-Johnson, Elijah Gilbert, Anna Havner
 
-Perceived Vulnerability to Disease: https://osf.io/7fjd6/files/5c84q
 
-Hypertension and Postpartum: https://osf.io/hq7vg/files/bcgwt
+
+# How to Run the Notebooks
+
+# Limitations
+
+# References
+
+# AI Use
+
+***
+
+# Project proposal
 
 # Data Summary
 

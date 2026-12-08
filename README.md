@@ -15,13 +15,14 @@ This project investigates how socioeconomic circumstances, pregnancy-related hea
 
 # Research Questions
 
-Anna: Does a mother's pre-existing physiological or psychological burden compound the negative impacts of pregnancy-related complications on newborn health?
+Anna: Does a mother’s pre-existing physiological or psychological burden have a greater effect on pregnancy-related complications and newborn health?
 
 Elijah: Which life circumstances best predict pregnant women's stress: economic status, relationship stability, or whether the pregnancy was planned?
 
 Victoria: How does age impact the relationship between socioeconomic status and the health of an individual across both datasets?
 
 # Data Sources
+
 We use two publicly available datasets obtained through the Open Science Framework (OSF).
 
 *Perceived Vulnerability to Disease: https://osf.io/7fjd6/files/5c84q*
@@ -51,8 +52,6 @@ Run the notebooks in their intended order, starting with the README file then th
 In each notebook, select Kernel → Restart Kernel and Run All Cells to reproduce the analysis and figures.
 
 
-# Limitations
-
 
 # References
 
@@ -60,18 +59,18 @@ Open Science Framework. (n.d.). Perceived Vulnerability to Disease dataset. http
 
 Open Science Framework. (n.d.). Hypertension and Postpartum dataset. https://osf.io/hq7vg/files/bcgwt
 
-# Contrubution Statement
+# Contribution Statement
 
-Anna Havner: Developed the first research question concerning physiological and psychological pregnancy burdens and newborn health and did associated analysis. She also prepared the slides for the presenatations by making the template.
+Anna Havner: Developed the first research question concerning physiological and psychological pregnancy burdens and newborn health and did associated analysis. She also prepared the slides for the presentations by creating template and editing README for final submission.
 
 Elijah Gilbert: Developed the second research question concerning life circumstances and maternal stress and did the associated analysis.
 
-Victoria Gemoets-Johnson: I developed the third research question concerning age, socioeconomic status, and maternal health and the associated analysis. I also prepared the README for final submission and cleaned up the presentation before final submission.
+Victoria Gemoets-Johnson: Developed the third research question concerning age, socioeconomic status, and maternal health and the associated analysis. Also prepared the README for final submission and cleaned up presentation before final submission.
 
 All group members: Contributed to the overall project development, interpretation, and final presentation. The GitHub commit history documents our individual contributions.
 
 # AI Use
-As permitted by the class AI tools were used as supplementary assistance during the development of this project. It helped with things such as exploring alternative visualization techniques among other things. Any place where AI was used is marked by a comment. AI was not treated as a source of research data or as a replacement for statistical reasoning and we did all the code ourselves with the exception of those marked off exceptions
+As permitted by the class, AI tools were used as supplementary assistance during the development of this project. It helped in instances such as exploring alternative visualization techniques amongst other necessities. Any place where AI was used is marked by a comment. AI was not treated as a source of research data or as a replacement for statistical reasoning, and we did all the code ourselves with the exception of marked items.
 
 
 ***
@@ -80,16 +79,14 @@ As permitted by the class AI tools were used as supplementary assistance during 
 
 # Data Summary
 
-We are working with two data sets, one that focuses on hypertension and postpartum and one that centers on disease aversion and pregnancy. We found these public data sets on the provided OSF website. The "Disease Aversion and Pregnancy" data set (PVD), was collected by The "Hypertension and Postpartum" data set (HRSN), was collected by
-
-Each row represents on individual person. The variables we are planning to use out of the PVD data set are The variables we are planning to use out of the HRSN data set are
+We are working with two data sets, one that focuses on hypertension and postpartum and one that centers on disease aversion and pregnancy. We found these public data sets on the provided OSF website. The "Disease Aversion and Pregnancy" data set (PVD), was collected by Agnieszka Sorokowska from the Institute of Psychology, University of Wroclaw, Poland. The "Hypertension and Postpartum" data set (HRSN), was collected by Mara Eve Murray Horwitz from the Boston Medical Center and Boston University Chobanian & Avedisian School of Medicine.
 
 # Question 1
-Anna - Does a mother’s pre-existing physiological or psychological burden compound the negative impacts of pregnancy-related complications on newborn health?
+Anna - Does a mother’s pre-existing physiological or psychological burden have a greater effect on pregnancy-related complications and newborn health?¶
 
-Plan: My overall plan is to examine the Perceived Vulnerability to Disease dataset to explore how extra physiological stress has adverse effects in pregnancy-related complications. I plan to use the columns noting prenatal physiological health in the individuals (Allergies, Asthma, Endometriosis, Diabetes, Hypertension, Thyroid problems, Hormonal Problems) to make a physiological health burden index, and use the columns noting prenatal psychological health (Perceived Stress Scale, Germ Aversion Sum, Infectability sum) to make a psychological health burden index. I will look into individual effects in newborn health (APGAR score, birth weight) but I will create an overall newborn health index to use for general comparisons.. I will then look at pregnancy-related complications (Pregnancy diabetes 1Y, Thyroid gland problems 1Y, Hypertension 1Y) with newborn health outcomes and compare differences among subsets of individuals with better or worse prenatal health.
+Plan: Examine the Perceived Vulnerability to Disease dataset to explore how extra physiological and psychological stress adverse effects in pregnancy-related complications. I plan to use the columns noting prenatal physiological health in the individuals (Asthma, Allergies, Epilepsy, Heart condition, Diabetes, Thyroid problems, Hypertension, Coronary heart disease, Anaemia, Endometriosis, Other diseases, Hormonal problems) to make a physiological health burden index. I plan to use the columns noting prenatal psychological health (Perceived Stress Scale, Germ Aversion Sum, Infectability sum) to make a psychological health burden index. I will look into individual effects in newborn health (APGAR score, birth weight) and pregnancy-related complications (Pregnancy diabetes 1y, Thyroid gland problems 1y, Hypertension 1y, Other diseases.1, Nausea) compare differences across individuals with better or worse prenatal health.
 
-Expected Outcomes: I expect to see that individuals with worse prenatal health, both physiological and psychological, have compounded adverse health effects during pregnancy on newborn health outcomes. One possible limitation is in examining psychological health, I don't have very much data on this. If I could find a similar dataset that also included anxiety, depression, etc. it could be better to examine the psychological aspect with. In making this first look, I have also discovered that a big limitation is inconsistency of data within my dataset. It is very unlikely that only one individual in this study had asthma, yet in the first plot I made, only one datapoint shows Yes to having had asthma.
+Expected Outcomes: I expect to see that individuals with worse prenatal health, both physiological and psychological, have compounded adverse health effects during pregnancy on newborn health outcomes. If my hunch is incorrect, I expect to see no difference between those with worth pre-pregnancy physiological or psychological burdens, and instead newborn health outcomes would all be similarly affected by complications during pregnancy.
 
 # Question 2
 Elijah - Which life circumstances best predict pregnant women's stress: economic status, relationship stability, or whether the pregnancy was planned?
@@ -115,16 +112,11 @@ My plan: my overall plan is to examine how age shapes the relationship between s
 Expected outcomes: I expect lower SES to be associated with worse health and more health-care strain in both datasets, and I hypothesize that the association will differ by age, mainly the older you are the worse SES status will impat your age. Because the samples are kinda small I expect some results to be suggestive rather than very clear of this prediction.
 
 
-## Checkpoint 2
 
-# Question 1
+# Summary of Findings
 
-# Question 2
+Across all three research questions, we did not find meaningful information that allows for making generalizations towards the larger population. Different life circumstances and lived experiences make it difficult to accurately compare how certain factors can affect pregnancy outcomes. Because of this, many of our factors tested did not yield solid correlations across participants. At the end of the day, every indiidual lives a very complicated life, and when it comes to pregnancy, each individual across many stressors, circumstances, and ages can process it all differently. Therefore, solid correlations are difficult to find without using large enough sample sizes and properly controlling for outside variables.
 
-# Question 3
-My Interpretations
+# Limitations
 
-These are plots that separately show the relations between age socioeconomic status and healthin order to see of there is any correlation especially after making the scores. In the PVD dataset, on the left, the points are pretty well distributed across the plot, suggesting that there is no clear linear relationship between SES and health and participants with both higher and lower SES scores experience a range of health outcomes no matter the age. In the HRSN dataset, the relationship between SES and postpartum health is also not clear and age does not appear to show a consistent pattern across these outcomes either, which is kinda concerning for my question.
-
-That being said, while there is no obvious correlation between the three factors, I would need to conduct statistical testing to determine whether these relationships are significant and possibly use a regression analysis with an age-by-SES interaction to investigate this further and see if there might be a small relationship between them.
-
+There were many limitations with this data analysis. The primary problem was lack of datapoints and lack of representation/diversity of individuals included in the study. The Perceived Vulnerability to Disease dataset only had 200 participants to start with, cleaning only left about half of that, and many variables analyzed had very few datapoints tied to them. Similarly in the Hypertension and Postpartum dataset, there were only about 80 participants. The PVD dataset was from a small population of Polish women, and the Hypertension dataset was from a small population of Boston women. These small amounts of people from such specific regions make conclusions harder to draw. For all questions utilizing both datasets, there are concerns on how sampling methods differed across studies and participants. Additionally, many variables being investigated across all questions are highly related with one another, making further analysis difficult without controlling properly or taking other nuances into account.

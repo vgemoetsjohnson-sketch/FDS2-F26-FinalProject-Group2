@@ -1,23 +1,82 @@
 # fds2-F26-finalproject-group2
+# Pregnancy Burdens, Stressors and Impacts
 # Names: Victoria Gemoets-Johnson, Elijah Gilbert, Anna Havner
 
-
-Team 2
+*Note*: Team 2
 - Anna (GitHub: @annahavner-byte) owns proposal.ipynb
 
 - Victoria (GitHub: @vgemoetsjohnson-sketch) . owns 00_load_data.ipynb
 
 - Elijah (GitHub: @elgilbert-star)
 
+# Summary
+
+This project investigates how socioeconomic circumstances, pregnancy-related health burdens, and postpartum health outcomes relate to maternal health. We use two publicly available datasets: the Perceived Vulnerability to Disease (PVD) pregnancy dataset and the Hypertension and Postpartum (HRSN) dataset. Our group explores three related research questions involving pregnancy-related physiological and psychological burdens, life circumstances associated with maternal stress, and the relationship between age, socioeconomic status (SES), and health. We use data cleaning, composite variable construction, exploratory visualizations, regression analysis, and predictive modeling to investigate these relationships. In particular, we examine whether age changes the relationship between SES and health and whether maternal health patterns differ across the two datasets.
+
+# Research Questions
+
+Anna: Does a mother's pre-existing physiological or psychological burden compound the negative impacts of pregnancy-related complications on newborn health?
+
+Elijah: Which life circumstances best predict pregnant women's stress: economic status, relationship stability, or whether the pregnancy was planned?
+
+Victoria: How does age impact the relationship between socioeconomic status and the health of an individual across both datasets?
+
+# Data Sources
+We use two publicly available datasets obtained through the Open Science Framework (OSF).
+
+*Perceived Vulnerability to Disease: https://osf.io/7fjd6/files/5c84q*
+
+This data is examining pregnancy-related health conditions, socioeconomic indicators, stress, and disease-related measures. You can download the dataset from the OSF link, click on the download button at the very top right corner of the page. From there click the upload button in jupyter lab and add it to the data folder (all data sets have been uploaded by us to the folder)
+
+*Hypertension and Postpartum: https://osf.io/hq7vg/files/bcgwt*
+
+This data is examining postpartum hypertension, healthcare access, social needs, and related health measures. Like in the data set above you can download the dataset from the OSF link, click on the download button at the very top right corner of the page. From there click the upload button in jupyter lab and add it to the data folder (all data sets have been uploaded by us to the folder)
 
 
-# Project Proposal
 
-by: Victoria Gemoets-Johnson, Elijah Gilbert, Anna Havner
+# How to Run the Notebooks - Steps
 
-Perceived Vulnerability to Disease: https://osf.io/7fjd6/files/5c84q
+Clone or download this repository from GitHub.
 
-Hypertension and Postpartum: https://osf.io/hq7vg/files/bcgwt
+Download both datasets from the OSF links above.
+
+Create a folder named data in the repository's root directory.
+
+Place pvdstudy.xlsx and hrsnstudy.csv inside the data folder.
+
+Open in Jupyter Lab
+
+Run the notebooks in their intended order, starting with the README file then the project proposal followed by the individual research-question analyses.
+
+In each notebook, select Kernel → Restart Kernel and Run All Cells to reproduce the analysis and figures.
+
+
+# Limitations
+
+
+# References
+
+Open Science Framework. (n.d.). Perceived Vulnerability to Disease dataset. https://osf.io/7fjd6/files/5c84q
+
+Open Science Framework. (n.d.). Hypertension and Postpartum dataset. https://osf.io/hq7vg/files/bcgwt
+
+# Contrubution Statement
+
+Anna Havner: Developed the first research question concerning physiological and psychological pregnancy burdens and newborn health and did associated analysis. She also prepared the slides for the presenatations by making the template.
+
+Elijah Gilbert: Developed the second research question concerning life circumstances and maternal stress and did the associated analysis.
+
+Victoria Gemoets-Johnson: I developed the third research question concerning age, socioeconomic status, and maternal health and the associated analysis. I also prepared the README for final submission and cleaned up the presentation before final submission.
+
+All group members: Contributed to the overall project development, interpretation, and final presentation. The GitHub commit history documents our individual contributions.
+
+# AI Use
+As permitted by the class AI tools were used as supplementary assistance during the development of this project. It helped with things such as exploring alternative visualization techniques among other things. Any place where AI was used is marked by a comment. AI was not treated as a source of research data or as a replacement for statistical reasoning and we did all the code ourselves with the exception of those marked off exceptions
+
+
+***
+
+# Project proposal
 
 # Data Summary
 

@@ -61,7 +61,7 @@ Open Science Framework. (n.d.). Hypertension and Postpartum dataset. https://osf
 
 # Contribution Statement
 
-Anna Havner: Developed the first research question concerning physiological and psychological pregnancy burdens and newborn health and did associated analysis. She also prepared the slides for the presentations by creating template and editing README for final submission.
+Anna Havner: Developed the first research question concerning physiological and psychological pregnancy burdens and newborn health and did associated analysis. She also prepared the slides for the presentation by creating a template, and edited README for final submission.
 
 Elijah Gilbert: Developed the second research question concerning life circumstances and maternal stress and did the associated analysis.
 

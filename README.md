@@ -26,22 +26,53 @@ We use two publicly available datasets obtained through the Open Science Framewo
 
 *Perceived Vulnerability to Disease: https://osf.io/7fjd6/files/5c84q*
 
-Used for examining pregnancy-related health conditions, socioeconomic indicators, stress, and disease-related measures. You can download the dataset from the OSF link, click on the download button at the very top right corner of the page. From there click the upload button in jupyter lab and add it to the data folder (all data sets have been uploaded by us to the folder)
+This data is examining pregnancy-related health conditions, socioeconomic indicators, stress, and disease-related measures. You can download the dataset from the OSF link, click on the download button at the very top right corner of the page. From there click the upload button in jupyter lab and add it to the data folder (all data sets have been uploaded by us to the folder)
 
 *Hypertension and Postpartum: https://osf.io/hq7vg/files/bcgwt*
 
+This data is examining postpartum hypertension, healthcare access, social needs, and related health measures. Like in the data set above you can download the dataset from the OSF link, click on the download button at the very top right corner of the page. From there click the upload button in jupyter lab and add it to the data folder (all data sets have been uploaded by us to the folder)
 
 
 
+# How to Run the Notebooks - Steps
 
+Clone or download this repository from GitHub.
 
-# How to Run the Notebooks
+Download both datasets from the OSF links above.
+
+Create a folder named data in the repository's root directory.
+
+Place pvdstudy.xlsx and hrsnstudy.csv inside the data folder.
+
+Open in Jupyter Lab
+
+Run the notebooks in their intended order, starting with the README file then the project proposal followed by the individual research-question analyses.
+
+In each notebook, select Kernel → Restart Kernel and Run All Cells to reproduce the analysis and figures.
+
 
 # Limitations
 
+
 # References
 
+Open Science Framework. (n.d.). Perceived Vulnerability to Disease dataset. https://osf.io/7fjd6/files/5c84q
+
+Open Science Framework. (n.d.). Hypertension and Postpartum dataset. https://osf.io/hq7vg/files/bcgwt
+
+# Contrubution Statement
+
+Anna Havner: Developed the first research question concerning physiological and psychological pregnancy burdens and newborn health and did associated analysis. She also prepared the slides for the presenatations by making the template.
+
+Elijah Gilbert: Developed the second research question concerning life circumstances and maternal stress and did the associated analysis.
+
+Victoria Gemoets-Johnson: I developed the third research question concerning age, socioeconomic status, and maternal health and the associated analysis. I also prepared the README for final submission and cleaned up the presentation before final submission.
+
+All group members: Contributed to the overall project development, interpretation, and final presentation. The GitHub commit history documents our individual contributions.
+
 # AI Use
+As permitted by the class AI tools were used as supplementary assistance during the development of this project. It helped with things such as exploring alternative visualization techniques among other things. Any place where AI was used is marked by a comment. AI was not treated as a source of research data or as a replacement for statistical reasoning and we did all the code ourselves with the exception of those marked off exceptions
+
 
 ***
 
